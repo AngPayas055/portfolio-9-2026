@@ -46,7 +46,7 @@ export const experiences = [
 export const projects = [
   {
     title: "Aramyaw BallClub",
-    link: "https://aramyaw.vercel.app",
+    link: "https://aramyaw.com",
     image: "/projects/aramyaw.gif",
     description:
       "A basketball league management platform for Aramyaw BallClub. I built season and division management, admin authentication, and a public league registration experience, with team registration in development.",
